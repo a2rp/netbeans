@@ -148,3 +148,7 @@ Save and load the list using a simple, documented format. Handle missing and mal
 - Keep UI operations on the EDT and business rules independently testable.
 - Use tests, debugger, Git diff, and a clean build to verify the result.
 - Clearly document persistence, runtime, and packaging limitations.
+
+## References
+
+- [Apache NetBeans documentation](https://netbeans.apache.org/kb/); [Apache NetBeans Java quick start](https://netbeans.apache.org/tutorial/main/kb/docs/java/quickstart/); [Java tutorials](https://dev.java/learn/)
